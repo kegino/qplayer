@@ -29,9 +29,9 @@ export const PLAN_FEATURES = [
 
 export const PLANS: Plan[] = [
   { id: "mensal", name: "Mensal", price: "R$35", period: "1 mês de acesso", keyword: "Plano Mensal QPlayer" },
-  { id: "trimestral", name: "Trimestral", price: "R$90", period: "3 meses de acesso", keyword: "Plano Trimestral QPlayer" },
+  { id: "trimestral", name: "Trimestral", price: "R$100", period: "3 meses de acesso", keyword: "Plano Trimestral QPlayer" },
   { id: "semestral", name: "Semestral", price: "R$170", period: "6 meses de acesso", keyword: "Plano Semestral QPlayer" },
-  { id: "anual", name: "Anual", price: "R$280", period: "12 meses de acesso", keyword: "Plano Anual QPlayer", featured: true, badge: "Mais escolhido" },
+  { id: "anual", name: "Anual", price: "R$300", period: "12 meses de acesso", keyword: "Plano Anual QPlayer", featured: true, badge: "Mais escolhido" },
 ];
 
 export function PlanCard({ plan }: { plan: Plan }) {

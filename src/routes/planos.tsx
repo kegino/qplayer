@@ -7,7 +7,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const TITLE = "Planos QPlayer — Preços a partir de R$35/mês";
 const DESCRIPTION =
-  "Conheça os planos QPlayer: mensal R$35, trimestral R$90, semestral R$170 e anual R$280. 30.000+ canais, 4K, futebol, filmes e séries.";
+  "Conheça os planos QPlayer: mensal R$35, trimestral R$100, semestral R$170 e anual R$300. 30.000+ canais, 4K, futebol, filmes e séries.";
 
 export const Route = createFileRoute("/planos")({
   head: () => ({

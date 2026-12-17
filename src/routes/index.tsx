@@ -9,7 +9,7 @@ import { HOME_FAQ } from "@/content/faq";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { POSTS } from "@/content/posts";
-import heroBg from "@/assets/hero-bg.jpg";
+import heroBg from "@/assets/hero-bg.webp";
 
 const TITLE = "QPlayer — IPTV Premium sem travar com 30.000+ canais em 4K";
 const DESCRIPTION =
@@ -57,7 +57,7 @@ export const Route = createFileRoute("/")({
               "@type": "AggregateOffer",
               priceCurrency: "BRL",
               lowPrice: "35",
-              highPrice: "280",
+              highPrice: "300",
               offerCount: PLANS.length,
               url: `${SITE_URL}/planos`,
               availability: "https://schema.org/InStock",

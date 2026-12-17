@@ -37,14 +37,8 @@ export function Hero() {
         </div>
 
         <div className="mt-8 flex flex-col items-center gap-2">
-          <div className="flex items-center gap-1" aria-label="Avaliação 4,9 de 5 estrelas">
-            {Array.from({ length: 5 }).map((_, i) => (
-              <Star key={i} className="size-5 fill-gold text-gold" aria-hidden="true" />
-            ))}
-            <span className="ml-2 font-semibold text-foreground">4,9/5</span>
-          </div>
           <p className="text-sm text-muted-foreground">
-            Mais de <strong className="text-foreground">7.400 clientes</strong> satisfeitos usando QPlayer
+            Suporte humano rápido e ativação imediata no <strong className="text-foreground">QPlayer</strong>
           </p>
         </div>
       </div>

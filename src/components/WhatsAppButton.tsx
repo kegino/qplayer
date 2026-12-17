@@ -42,7 +42,7 @@ export function WhatsAppButton({
       href={href ?? whatsappUrl(keyword)}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={ariaLabel ?? `${label} via WhatsApp`}
+      aria-label={ariaLabel ?? (href ? label : `${label} via WhatsApp`)}
       className={cn(base, variants[variant], sizes[size], className)}
     >
       <WhatsAppIcon className="size-5 shrink-0" />
