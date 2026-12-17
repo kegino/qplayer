@@ -1,3 +1,6 @@
+export const CHECKOUT_URL =
+  "https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=qplayer";
+
 export const WHATSAPP_PHONE = "5511933821957";
 
 export function whatsappUrl(keyword: string = "QPlayer"): string {

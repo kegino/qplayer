@@ -111,9 +111,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg?v=lotus" },
-      { rel: "icon", type: "image/webp", href: "/logo-lotus.webp?v=lotus" },
-      { rel: "apple-touch-icon", href: "/apple-touch-icon.png?v=lotus" },
+      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
+      { rel: "icon", type: "image/webp", href: "/logo-mark.webp" },
+      { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
       { rel: "manifest", href: "/site.webmanifest" },
       { rel: "alternate", type: "application/rss+xml", title: "QPlayer — Blog", href: "/rss.xml" },
     ],

@@ -35,8 +35,8 @@ export const Route = createFileRoute("/")({
       title: TITLE,
       description: DESCRIPTION,
       path: "/",
-      image: "/og-image.webp",
-    }),
+      image: "/og-image.webp"
+        }),
     links: [
       { rel: "canonical", href: canonicalUrl("/") },
       { rel: "preload", as: "image", href: heroBg, fetchpriority: "high" } as any,
@@ -52,12 +52,6 @@ export const Route = createFileRoute("/")({
             brand: { "@type": "Brand", name: "QPlayer" },
             description: DESCRIPTION,
             image: `${SITE_URL}/og-image.webp`,
-            aggregateRating: {
-              "@type": "AggregateRating",
-              ratingValue: "4.9",
-              bestRating: "5",
-              reviewCount: "7412",
-            },
             offers: {
               "@type": "AggregateOffer",
               priceCurrency: "BRL",
@@ -72,11 +66,11 @@ export const Route = createFileRoute("/")({
                 price: p.price.replace(/[^\d]/g, ""),
                 priceCurrency: "BRL",
                 url: `${SITE_URL}/planos`,
-                availability: "https://schema.org/InStock",
-              })),
-            },
-          }),
-      },
+                availability: "https://schema.org/InStock"
+        }))
+        }
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -85,10 +79,10 @@ export const Route = createFileRoute("/")({
           mainEntity: HOME_FAQ.map((f) => ({
             "@type": "Question",
             name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
+            acceptedAnswer: { "@type": "Answer", text: f.a }
+        }))
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -99,14 +93,14 @@ export const Route = createFileRoute("/")({
             "@type": "ListItem",
             position: i + 1,
             url: `${SITE_URL}/blog/${p.slug}`,
-            name: p.title,
-          })),
+            name: p.title
+        }))
+        })
+        },
+    ]
         }),
-      },
-    ],
-  }),
-  component: Index,
-});
+  component: Index
+        });
 
 function Index() {
   return (

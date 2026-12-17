@@ -1,5 +1,6 @@
 import { Check, Star } from "lucide-react";
 import { WhatsAppButton } from "./WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
 
 export interface Plan {
@@ -16,6 +17,7 @@ export const PLAN_FEATURES = [
   "30.000+ Canais ao vivo",
   "Filmes e Séries atualizados",
   "Qualidade 4K, Full HD, HD, SD",
+  "2 telas simultâneas",
   "Futebol e Esportes ao vivo",
   "Desenhos e Kids",
   "Categoria Adulto (+18)",
@@ -26,10 +28,10 @@ export const PLAN_FEATURES = [
 ];
 
 export const PLANS: Plan[] = [
-  { id: "mensal", name: "Mensal", price: "R$35", period: "1 mês de acesso", keyword: "Plano Mensal Lotus IPTV" },
-  { id: "trimestral", name: "Trimestral", price: "R$90", period: "3 meses de acesso", keyword: "Plano Trimestral Lotus IPTV" },
-  { id: "semestral", name: "Semestral", price: "R$170", period: "6 meses de acesso", keyword: "Plano Semestral Lotus IPTV" },
-  { id: "anual", name: "Anual", price: "R$280", period: "12 meses de acesso", keyword: "Plano Anual Lotus IPTV", featured: true, badge: "Mais escolhido" },
+  { id: "mensal", name: "Mensal", price: "R$35", period: "1 mês de acesso", keyword: "Plano Mensal QPlayer" },
+  { id: "trimestral", name: "Trimestral", price: "R$90", period: "3 meses de acesso", keyword: "Plano Trimestral QPlayer" },
+  { id: "semestral", name: "Semestral", price: "R$170", period: "6 meses de acesso", keyword: "Plano Semestral QPlayer" },
+  { id: "anual", name: "Anual", price: "R$280", period: "12 meses de acesso", keyword: "Plano Anual QPlayer", featured: true, badge: "Mais escolhido" },
 ];
 
 export function PlanCard({ plan }: { plan: Plan }) {
@@ -66,12 +68,13 @@ export function PlanCard({ plan }: { plan: Plan }) {
 
       <div className="mt-7 flex flex-col gap-2">
         <WhatsAppButton
+          href={CHECKOUT_URL}
           keyword={plan.keyword}
           label="Assinar Agora"
           variant={plan.featured ? "primary" : "whatsapp"}
         />
         <WhatsAppButton
-          keyword={`Teste ${plan.name} Lotus IPTV`}
+          keyword={`Teste ${plan.name} QPlayer`}
           label="Fazer Teste Grátis"
           variant="ghost"
           size="sm"
