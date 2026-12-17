@@ -4,6 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 const TITLE = "Teste QPlayer Grátis — Solicite pelo WhatsApp";
 const DESCRIPTION =
@@ -48,7 +49,7 @@ function TestePage() {
             </ul>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <WhatsAppButton keyword="Teste Grátis QPlayer" label="Solicitar Teste Grátis" variant="whatsapp" size="lg" />
-              <WhatsAppButton keyword="Assinatura QPlayer" label="Assinar Agora" variant="primary" size="lg" />
+              <WhatsAppButton href={CHECKOUT_URL} keyword="Assinatura QPlayer" label="Assinar Agora" variant="primary" size="lg" />
             </div>
           </div>
 

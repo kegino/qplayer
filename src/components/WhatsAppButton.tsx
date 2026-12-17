@@ -3,6 +3,7 @@ import { whatsappUrl } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
 
 interface Props {
+  href?: string;
   keyword?: string;
   label: string;
   variant?: "primary" | "secondary" | "whatsapp" | "ghost";
@@ -37,7 +38,7 @@ export function WhatsAppButton({
 }: Props) {
   return (
     <a
-      href={whatsappUrl(keyword)}
+      href={href ?? whatsappUrl(keyword)}
       target="_blank"
       rel="noopener noreferrer"
       aria-label={ariaLabel ?? `${label} via WhatsApp`}

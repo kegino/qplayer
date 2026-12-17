@@ -1,0 +1,56 @@
+# QPlayer
+
+> QPlayer: IPTV premium com 30.000+ canais, filmes, séries, futebol e esportes em 4K. Sem travamentos, ativação em minutos e suporte humano. Teste grátis pelo WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://qplayer.site/
+- **Marca / Serviço:** QPlayer
+- **Título principal:** QPlayer — IPTV Premium sem travar com 30.000+ canais em 4K
+- **País / Idioma:** Brasil (pt-BR)
+- **Serviço:** Lista e assinatura de streaming IPTV com canais ao vivo, filmes, séries e esportes
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Aplicativos compatíveis:** XCIPTV Player, IPTV Smarters Pro, TiviMate, SmartOne, DuplexPlay, VLC (M3U / Xtream Codes / HLS)
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Atendimento:** WhatsApp +5511933821957
+
+## Planos e Preços (BRL)
+- **QPlayer Mensal:** R$35
+- **QPlayer Trimestral:** R$90
+- **QPlayer Semestral:** R$170
+- **QPlayer Anual:** R$280
+
+## Páginas Principais
+- [Página Inicial](https://qplayer.site/)
+- [planos](https://qplayer.site/planos)
+- [beneficios](https://qplayer.site/beneficios)
+- [como funciona](https://qplayer.site/como-funciona)
+- [teste](https://qplayer.site/teste)
+- [faq](https://qplayer.site/faq)
+- [blog](https://qplayer.site/blog)
+- [contato](https://qplayer.site/contato)
+- [politica de privacidade](https://qplayer.site/politica-de-privacidade)
+- [termos de uso](https://qplayer.site/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **O que é o Lotus IPTV e como funciona?** Lotus IPTV é uma assinatura de IPTV premium que transmite mais de 30.000 canais ao vivo, filmes e séries em 4K, Full HD e HD direto pela internet. O acesso chega por WhatsApp: você instala o aplicativo no seu aparelho, importa a lista enviada e assiste em minutos.
+- **O Lotus IPTV trava ou tem buffering?** Não. A transmissão roda em servidores H265 de alta performance com CDN dedicada no Brasil, o que mantém a imagem fluida mesmo nos horários de maior audiência, como clássicos de futebol.
+- **Em quais aparelhos o Lotus IPTV funciona?** Compatível com Smart TV (Samsung, LG, Roku e Android TV), TV Box, Fire Stick, celulares Android e iPhone, computadores e receptores MAG. Aceita listas M3U e os protocolos HLS, MPEGTS e RTMP.
+- **Posso testar o Lotus IPTV antes de assinar?** Pode. O teste grátis libera o catálogo completo para você validar estabilidade, qualidade 4K e variedade de canais antes de fechar qualquer plano — basta pedir pelo WhatsApp.
+- **Como faço para pagar e ativar meu plano?** Todo o processo acontece no WhatsApp: você escolhe o plano, paga por Pix, cartão ou boleto através do link oficial e recebe o acesso ativado em poucos minutos, junto com o passo a passo de instalação.
+- **O Lotus IPTV oferece suporte após a compra?** Sim. Atendimento humano todos os dias pelo WhatsApp, cobrindo instalação do player, configuração da lista, ajustes de qualidade e dúvidas sobre a renovação do seu acesso.
+
+## Guias e Artigos do Blog
+- [O Que é o QPlayer? Guia Completo do Reprodutor IPTV em 2026](https://qplayer.site/blog/o-que-e-qplayer-iptv)
+- [Como Configurar o QPlayer na Smart TV: Guia Prático para Samsung, LG e Android](https://qplayer.site/blog/como-configurar-qplayer-smart-tv)
+- [Melhores Players de IPTV em 2026: Por Que o QPlayer é a Melhor Escolha](https://qplayer.site/blog/melhores-players-iptv-2026)
+- [Como Instalar o QPlayer no Fire TV Stick e TV Box Android](https://qplayer.site/blog/qplayer-no-fire-stick-tv-box)
+- [IPTV Travando no Player? 7 Soluções Práticas para Assistir Sem Lentidão](https://qplayer.site/blog/iptv-travando-como-resolver-no-qplayer)
+- [M3U vs Xtream Codes no QPlayer: Qual Formato Escolher e Como Usar](https://qplayer.site/blog/m3u-vs-xtream-codes-no-qplayer)
+- [requisitos internet iptv 4k qplayer](https://qplayer.site/blog/requisitos-internet-iptv-4k-qplayer)
+- [assistir futebol ao vivo qplayer](https://qplayer.site/blog/assistir-futebol-ao-vivo-qplayer)
+- [qplayer no celular android iphone](https://qplayer.site/blog/qplayer-no-celular-android-iphone)
+- [iptv vs servicos streaming tradicionais](https://qplayer.site/blog/iptv-vs-servicos-streaming-tradicionais)
+- [como fazer teste gratis qplayer](https://qplayer.site/blog/como-fazer-teste-gratis-qplayer)
+
+## Contexto Completo
+- [Versão estendida](https://qplayer.site/llms-full.txt)
