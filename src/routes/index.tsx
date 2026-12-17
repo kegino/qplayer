@@ -11,23 +11,23 @@ import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { POSTS } from "@/content/posts";
 import heroBg from "@/assets/hero-bg.webp";
 
-const TITLE = "QPlayer — IPTV Premium sem travar com 30.000+ canais em 4K";
+const TITLE = "QPlayer — Baixe o App, Digite o Código e Assista em 4K";
 const DESCRIPTION =
-  "QPlayer: IPTV premium com 30.000+ canais, filmes, séries, futebol e esportes em 4K. Sem travamentos, ativação em minutos e suporte humano. Teste grátis pelo WhatsApp.";
+  "Instale o aplicativo QPlayer na sua Smart TV ou TV Box, informe o código de ativação e abra 30.000+ canais em 4K. Teste grátis de 4h antes de assinar.";
 
 const BENEFITS = [
-  { icon: Zap, title: "Sem travamentos", desc: "Rede H265 com CDN dedicada mantém o sinal estável até nos jogos de maior audiência." },
-  { icon: Tv, title: "30.000+ canais", desc: "Grade nacional e internacional atualizada todo dia, disponível em 4K, Full HD e HD." },
-  { icon: Film, title: "Filmes e séries", desc: "Centenas de títulos em lançamento, dublado e legendado, renovados semanalmente." },
-  { icon: Trophy, title: "Futebol e esportes", desc: "Brasileirão, Champions, UFC, F1 e todos os pay-per-view incluídos na assinatura." },
-  { icon: ShieldCheck, title: "Ativação segura", desc: "Pix, cartão ou boleto via gateway protegido — acesso liberado em minutos." },
-  { icon: Headphones, title: "Suporte humano", desc: "Time real no WhatsApp todos os dias para instalar, configurar e renovar." },
+  { icon: Zap, title: "Instalação guiada", desc: "Você recebe o link do app e o código de ativação no WhatsApp, com foto de cada tela do processo." },
+  { icon: Tv, title: "Código único de acesso", desc: "Um só código libera a grade completa no aparelho, sem digitar lista, servidor ou senha complicada." },
+  { icon: Film, title: "Catálogo dentro do app", desc: "Filmes e séries organizados por categoria e ano, com busca pelo nome direto no controle remoto." },
+  { icon: Trophy, title: "Guia de programação", desc: "Veja o que está passando e o que vem a seguir nos canais de esporte antes de trocar de canal." },
+  { icon: ShieldCheck, title: "Troca de aparelho simples", desc: "Comprou TV nova? Reinstalamos o QPlayer e reaproveitamos seu código sem custo extra." },
+  { icon: Headphones, title: "Ajuda para instalar", desc: "Se travar em alguma tela da instalação, mandamos vídeo curto mostrando exatamente onde clicar." },
 ];
 
 const STEPS = [
-  { n: "01", title: "Escolha seu plano", desc: "Decida entre os planos mensal, trimestral, semestral ou anual do QPlayer." },
-  { n: "02", title: "Confirme no WhatsApp", desc: "Envie o comprovante pelo atendimento e receba a ativação quase imediata." },
-  { n: "03", title: "Instale e aproveite", desc: "Adicione a lista no player do seu aparelho e comece a assistir em 4K." },
+  { n: "01", title: "Baixe o aplicativo", desc: "Na loja da sua Smart TV ou pelo link que enviamos para TV Box e Fire Stick." },
+  { n: "02", title: "Digite o código", desc: "Informe o código de ativação recebido no WhatsApp e confirme com o botão OK do controle." },
+  { n: "03", title: "Grade liberada", desc: "Os canais carregam na hora e você já pode favoritar os que mais assiste." },
 ];
 
 export const Route = createFileRoute("/")({
@@ -112,9 +112,9 @@ function Index() {
       <section className="py-20 sm:py-28">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Por que QPlayer"
-            title={<>A experiência IPTV que <span className="gradient-text">você merece</span></>}
-            description="Infraestrutura própria, catálogo completo e atendimento de verdade. Teste antes de acreditar."
+            eyebrow="O aplicativo QPlayer"
+            title={<>Instalar é a parte <span className="gradient-text">mais fácil</span></>}
+            description="Nada de lista M3U ou configuração técnica: app instalado, código digitado e a TV funcionando."
           />
           <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {BENEFITS.map(({ icon: Icon, title, desc }) => (
@@ -134,16 +134,16 @@ function Index() {
       <section id="planos" className="py-20 sm:py-28 border-t border-white/5">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Planos QPlayer"
-            title="Planos honestos, sem letras miúdas"
-            description="O mesmo catálogo premium em todos os planos — a diferença é só a duração e quanto você economiza."
+            eyebrow="Assinatura do app"
+            title="Quanto tempo você quer de acesso?"
+            description="Todos os períodos liberam o mesmo aplicativo completo, com 2 telas: R$35 no mensal e R$300 no anual."
           />
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {PLANS.map((p) => <PlanCard key={p.id} plan={p} />)}
           </div>
           <div className="mt-10 text-center">
             <Link to="/planos" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
-              Ver detalhes completos dos planos <ArrowRight className="size-4" aria-hidden="true" />
+              Comparar os períodos de assinatura <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -153,8 +153,8 @@ function Index() {
       <section className="py-20 sm:py-28 border-t border-white/5">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Como funciona"
-            title="Ativação em 3 passos simples"
+            eyebrow="Instalação passo a passo"
+            title="Do download ao primeiro canal"
           />
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {STEPS.map((s) => (
@@ -176,14 +176,14 @@ function Index() {
             <div className="relative">
               <Sparkles className="mx-auto size-8 text-accent" aria-hidden="true" />
               <h2 className="mt-4 font-display text-3xl font-bold sm:text-5xl">
-                Comece agora com <span className="gradient-text">teste grátis</span>
+                Instale hoje e teste <span className="gradient-text">por 4h grátis</span>
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-                Experimente o QPlayer sem custo e confirme por você mesmo a imagem em 4K que não trava.
+                Baixe o app, use o código de teste e confira a grade completa no seu aparelho antes de pagar qualquer valor.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-                <WhatsAppButton keyword="Teste Grátis QPlayer" label="Quero Testar Grátis" variant="whatsapp" size="lg" />
-                <WhatsAppButton href={CHECKOUT_URL} keyword="Assinatura QPlayer" label="Assinar Agora" variant="primary" size="lg" />
+                <WhatsAppButton keyword="Teste Grátis QPlayer" label="Receber código de teste" variant="whatsapp" size="lg" />
+                <WhatsAppButton href={CHECKOUT_URL} keyword="Assinatura QPlayer" label="Assinar o QPlayer" variant="primary" size="lg" />
               </div>
             </div>
           </div>
@@ -194,15 +194,15 @@ function Index() {
       <section className="py-20 sm:py-28 border-t border-white/5">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Perguntas frequentes"
-            title="Tudo o que você precisa saber sobre QPlayer"
+            eyebrow="Dúvidas de instalação"
+            title="Perguntas sobre o app e o código"
           />
           <div className="mt-14">
             <FaqAccordion items={HOME_FAQ} />
             <p className="mt-8 text-center text-sm text-muted-foreground">
-              Não encontrou sua dúvida?{" "}
-              <Link to="/faq" className="text-primary hover:underline">Veja todas as perguntas</Link> ou{" "}
-              <Link to="/contato" className="text-primary hover:underline">fale conosco</Link>.
+              Ficou alguma tela sem entender?{" "}
+              <Link to="/faq" className="text-primary hover:underline">Leia o FAQ completo</Link> ou{" "}
+              <Link to="/contato" className="text-primary hover:underline">chame no WhatsApp</Link>.
             </p>
           </div>
         </div>
