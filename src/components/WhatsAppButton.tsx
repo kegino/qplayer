@@ -29,6 +29,7 @@ const sizes = {
 };
 
 export function WhatsAppButton({
+  href,
   keyword = "QPlayer",
   label,
   variant = "primary",
